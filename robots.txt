@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Agregar Sitemap: https://DOMINIO-PUBLICO/sitemap.xml al publicar.

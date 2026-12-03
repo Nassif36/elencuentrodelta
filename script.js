@@ -29,9 +29,9 @@ updateHeader();
 
 const message = "¡Hola! Estuve viendo El Encuentro Delta y quisiera consultar por disponibilidad, tarifas y reservas. ¡Gracias!";
 if (/^[1-9]\d{7,14}$/.test(WHATSAPP_NUMBER)) {
-  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
   document.querySelectorAll(".whatsapp-link").forEach((link) => {
-    link.href = url;
+    const linkMessage = link.dataset.whatsappMessage || message;
+    link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(linkMessage)}`;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
   });
